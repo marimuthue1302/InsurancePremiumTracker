@@ -274,16 +274,6 @@ export default function App() {
                   {formatINR(policy.monthlyPremium)}
                 </strong>
               </span>
-
-              <span>
-                <Text type="secondary">
-                  Actual historical premiums
-                </Text>
-
-                <strong>
-                  {formatINR(summary.actualPaid)}
-                </strong>
-              </span>
             </div>
           </div>
 
